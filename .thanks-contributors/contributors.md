@@ -38,6 +38,13 @@
         </a>
     </td>
     <td align="center">
+        <a href="https://github.com/helantianshen">
+            <img src="https://avatars.githubusercontent.com/u/141197888?v=4" width="50;" alt="helantianshen"/>
+            <br />
+            <sub><b>helantianshen</b></sub>
+        </a>
+    </td>
+    <td align="center">
         <a href="https://github.com/NopeCharon">
             <img src="https://avatars.githubusercontent.com/u/115794254?v=4" width="50;" alt="NopeCharon"/>
             <br />
@@ -49,13 +56,6 @@
             <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="50;" alt="Sunrisepeak"/>
             <br />
             <sub><b>Sunrisepeak</b></sub>
-        </a>
-    </td>
-    <td align="center">
-        <a href="https://github.com/helantianshen">
-            <img src="https://avatars.githubusercontent.com/u/141197888?v=4" width="50;" alt="helantianshen"/>
-            <br />
-            <sub><b>helantianshen</b></sub>
         </a>
     </td>
     <td align="center">
