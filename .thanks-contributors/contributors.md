@@ -147,6 +147,13 @@
 </tr>
 <tr>
     <td align="center">
+        <a href="https://github.com/Donggon-sys">
+            <img src="https://avatars.githubusercontent.com/u/63091200?v=4" width="50;" alt="Donggon-sys"/>
+            <br />
+            <sub><b>Donggon-sys</b></sub>
+        </a>
+    </td>
+    <td align="center">
         <a href="https://github.com/HalfAnElephant">
             <img src="https://avatars.githubusercontent.com/u/67222274?v=4" width="50;" alt="HalfAnElephant"/>
             <br />
@@ -158,6 +165,13 @@
             <img src="https://avatars.githubusercontent.com/u/151939174?v=4" width="50;" alt="Hebown"/>
             <br />
             <sub><b>Hebown</b></sub>
+        </a>
+    </td>
+    <td align="center">
+        <a href="https://github.com/jepharaujo">
+            <img src="https://avatars.githubusercontent.com/u/63349553?v=4" width="50;" alt="jepharaujo"/>
+            <br />
+            <sub><b>jepharaujo</b></sub>
         </a>
     </td>
     <td align="center">
@@ -202,6 +216,8 @@
             <sub><b>xv1rcn</b></sub>
         </a>
     </td>
+</tr>
+<tr>
     <td align="center">
         <a href="https://github.com/yizhinailong">
             <img src="https://avatars.githubusercontent.com/u/119092375?v=4" width="50;" alt="yizhinailong"/>
@@ -216,8 +232,6 @@
             <sub><b>Zlyraz</b></sub>
         </a>
     </td>
-</tr>
-<tr>
     <td align="center">
         <a href="https://github.com/wil1jiang">
             <img src="https://avatars.githubusercontent.com/u/48466892?v=4" width="50;" alt="wil1jiang"/>
@@ -274,7 +288,5 @@
             <sub><b>tiansongyu</b></sub>
         </a>
     </td>
-    <td></td>
-    <td></td>
 </tr>
 </table>
