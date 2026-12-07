@@ -1,6 +1,6 @@
 {
   "thanks-contributors": "1.1.0",
-  "count": 40,
+  "count": 42,
   "display": {
     "sort_pinned": [],
     "sort_by": "recent_commits",
@@ -12,8 +12,8 @@
       "name": "Sunrisepeak",
       "email": null,
       "login": "Sunrisepeak",
-      "contributions": 2329,
-      "recent_commits": 1504
+      "contributions": 2347,
+      "recent_commits": 1522
     },
     {
       "name": "FrozenLemonTee",
@@ -156,6 +156,13 @@
       "recent_commits": 1
     },
     {
+      "name": "dreamyloong2005",
+      "email": null,
+      "login": "dreamyloong2005",
+      "contributions": 1,
+      "recent_commits": 1
+    },
+    {
       "name": "HalfAnElephant",
       "email": null,
       "login": "HalfAnElephant",
@@ -201,6 +208,13 @@
       "name": "ralfsqual",
       "email": null,
       "login": "ralfsqual",
+      "contributions": 1,
+      "recent_commits": 1
+    },
+    {
+      "name": "Shinonome-Ryoko14",
+      "email": null,
+      "login": "Shinonome-Ryoko14",
       "contributions": 1,
       "recent_commits": 1
     },
@@ -653,6 +667,15 @@
         }
       ]
     },
+    "Sunrisepeak/sqlite3-m": {
+      "count": 1,
+      "contributors": [
+        {
+          "name": "Sunrisepeak",
+          "email": null
+        }
+      ]
+    },
     "Sunrisepeak/template-test": {
       "count": 1,
       "contributors": [
@@ -943,7 +966,7 @@
       ]
     },
     "mcpp-community/mcpp": {
-      "count": 13,
+      "count": 14,
       "contributors": [
         {
           "name": "Sunrisepeak",
@@ -979,6 +1002,10 @@
         },
         {
           "name": "Donggon-sys",
+          "email": null
+        },
+        {
+          "name": "dreamyloong2005",
           "email": null
         },
         {
@@ -1044,10 +1071,14 @@
       ]
     },
     "mcpp-community/mcpp-plugins": {
-      "count": 2,
+      "count": 3,
       "contributors": [
         {
           "name": "Sunrisepeak",
+          "email": null
+        },
+        {
+          "name": "Shinonome-Ryoko14",
           "email": null
         },
         {

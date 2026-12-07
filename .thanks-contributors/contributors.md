@@ -154,6 +154,13 @@
         </a>
     </td>
     <td align="center">
+        <a href="https://github.com/dreamyloong2005">
+            <img src="https://avatars.githubusercontent.com/u/26353528?v=4" width="50;" alt="dreamyloong2005"/>
+            <br />
+            <sub><b>dreamyloong2005</b></sub>
+        </a>
+    </td>
+    <td align="center">
         <a href="https://github.com/HalfAnElephant">
             <img src="https://avatars.githubusercontent.com/u/67222274?v=4" width="50;" alt="HalfAnElephant"/>
             <br />
@@ -203,6 +210,15 @@
         </a>
     </td>
     <td align="center">
+        <a href="https://github.com/Shinonome-Ryoko14">
+            <img src="https://avatars.githubusercontent.com/u/242201220?v=4" width="50;" alt="Shinonome-Ryoko14"/>
+            <br />
+            <sub><b>Shinonome-Ryoko14</b></sub>
+        </a>
+    </td>
+</tr>
+<tr>
+    <td align="center">
         <a href="https://github.com/topshihun">
             <img src="https://avatars.githubusercontent.com/u/89700178?v=4" width="50;" alt="topshihun"/>
             <br />
@@ -216,8 +232,6 @@
             <sub><b>xv1rcn</b></sub>
         </a>
     </td>
-</tr>
-<tr>
     <td align="center">
         <a href="https://github.com/yizhinailong">
             <img src="https://avatars.githubusercontent.com/u/119092375?v=4" width="50;" alt="yizhinailong"/>
@@ -274,6 +288,8 @@
             <sub><b>jwaiting</b></sub>
         </a>
     </td>
+</tr>
+<tr>
     <td align="center">
         <a href="https://github.com/sky-littlestar">
             <img src="https://avatars.githubusercontent.com/u/59217691?v=4" width="50;" alt="sky-littlestar"/>
@@ -288,5 +304,13 @@
             <sub><b>tiansongyu</b></sub>
         </a>
     </td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
 </tr>
 </table>
