@@ -12,8 +12,8 @@
       "name": "Sunrisepeak",
       "email": null,
       "login": "Sunrisepeak",
-      "contributions": 2349,
-      "recent_commits": 1524
+      "contributions": 2362,
+      "recent_commits": 1537
     },
     {
       "name": "togg53192-cmd",
@@ -33,8 +33,8 @@
       "name": "ZheFeng7110",
       "email": null,
       "login": "ZheFeng7110",
-      "contributions": 11,
-      "recent_commits": 11
+      "contributions": 12,
+      "recent_commits": 12
     },
     {
       "name": "raghavraut",
@@ -65,18 +65,18 @@
       "recent_commits": 8
     },
     {
+      "name": "helantianshen",
+      "email": null,
+      "login": "helantianshen",
+      "contributions": 7,
+      "recent_commits": 7
+    },
+    {
       "name": "julixian",
       "email": null,
       "login": "julixian",
       "contributions": 6,
       "recent_commits": 6
-    },
-    {
-      "name": "helantianshen",
-      "email": null,
-      "login": "helantianshen",
-      "contributions": 5,
-      "recent_commits": 5
     },
     {
       "name": "NopeCharon",
@@ -1142,7 +1142,7 @@
       ]
     },
     "mcpp-community/mcpp-ide": {
-      "count": 2,
+      "count": 3,
       "contributors": [
         {
           "name": "Sunrisepeak",
@@ -1150,6 +1150,10 @@
         },
         {
           "name": "xllmapi-official",
+          "email": null
+        },
+        {
+          "name": "helantianshen",
           "email": null
         }
       ]

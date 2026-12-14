@@ -165,17 +165,17 @@ jobs:
 </tr>
 <tr>
     <td align="center">
-        <a href="https://github.com/julixian">
-            <img src="https://avatars.githubusercontent.com/u/69948116?v=4" width="50;" alt="julixian"/>
-            <br />
-            <sub><b>julixian</b></sub>
-        </a>
-    </td>
-    <td align="center">
         <a href="https://github.com/helantianshen">
             <img src="https://avatars.githubusercontent.com/u/141197888?v=4" width="50;" alt="helantianshen"/>
             <br />
             <sub><b>helantianshen</b></sub>
+        </a>
+    </td>
+    <td align="center">
+        <a href="https://github.com/julixian">
+            <img src="https://avatars.githubusercontent.com/u/69948116?v=4" width="50;" alt="julixian"/>
+            <br />
+            <sub><b>julixian</b></sub>
         </a>
     </td>
     <td align="center">
