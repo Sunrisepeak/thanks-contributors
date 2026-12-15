@@ -114,13 +114,6 @@ jobs:
         </a>
     </td>
     <td align="center">
-        <a href="https://github.com/togg53192-cmd">
-            <img src="https://avatars.githubusercontent.com/u/222877182?v=4" width="50;" alt="togg53192-cmd"/>
-            <br />
-            <sub><b>togg53192-cmd</b></sub>
-        </a>
-    </td>
-    <td align="center">
         <a href="https://github.com/FrozenLemonTee">
             <img src="https://avatars.githubusercontent.com/u/64787592?v=4" width="50;" alt="FrozenLemonTee"/>
             <br />
@@ -135,35 +128,12 @@ jobs:
         </a>
     </td>
     <td align="center">
-        <a href="https://github.com/raghavraut">
-            <img src="https://avatars.githubusercontent.com/u/282240492?v=4" width="50;" alt="raghavraut"/>
-            <br />
-            <sub><b>raghavraut</b></sub>
-        </a>
-    </td>
-    <td align="center">
-        <a href="https://github.com/reblox01">
-            <img src="https://avatars.githubusercontent.com/u/74146687?v=4" width="50;" alt="reblox01"/>
-            <br />
-            <sub><b>reblox01</b></sub>
-        </a>
-    </td>
-    <td align="center">
-        <a href="https://github.com/rfhwef">
-            <img src="https://avatars.githubusercontent.com/u/362346212?v=4" width="50;" alt="rfhwef"/>
-            <br />
-            <sub><b>rfhwef</b></sub>
-        </a>
-    </td>
-    <td align="center">
         <a href="https://github.com/Ximiaw">
             <img src="https://avatars.githubusercontent.com/u/159742668?v=4" width="50;" alt="Ximiaw"/>
             <br />
             <sub><b>Ximiaw</b></sub>
         </a>
     </td>
-</tr>
-<tr>
     <td align="center">
         <a href="https://github.com/helantianshen">
             <img src="https://avatars.githubusercontent.com/u/141197888?v=4" width="50;" alt="helantianshen"/>
@@ -192,6 +162,8 @@ jobs:
             <sub><b>Sunrisepeak</b></sub>
         </a>
     </td>
+</tr>
+<tr>
     <td align="center">
         <a href="https://github.com/lczllx">
             <img src="https://avatars.githubusercontent.com/u/202370393?v=4" width="50;" alt="lczllx"/>
@@ -220,8 +192,6 @@ jobs:
             <sub><b>MoYingJi</b></sub>
         </a>
     </td>
-</tr>
-<tr>
     <td align="center">
         <a href="https://github.com/xllmapi-official">
             <img src="https://avatars.githubusercontent.com/u/273522812?v=4" width="50;" alt="xllmapi-official"/>
@@ -237,31 +207,10 @@ jobs:
         </a>
     </td>
     <td align="center">
-        <a href="https://github.com/DarkyHArry">
-            <img src="https://avatars.githubusercontent.com/u/70789449?v=4" width="50;" alt="DarkyHArry"/>
-            <br />
-            <sub><b>DarkyHArry</b></sub>
-        </a>
-    </td>
-    <td align="center">
         <a href="https://github.com/lihaoze123">
             <img src="https://avatars.githubusercontent.com/u/35329574?v=4" width="50;" alt="lihaoze123"/>
             <br />
             <sub><b>lihaoze123</b></sub>
-        </a>
-    </td>
-    <td align="center">
-        <a href="https://github.com/metalim">
-            <img src="https://avatars.githubusercontent.com/u/230431?v=4" width="50;" alt="metalim"/>
-            <br />
-            <sub><b>metalim</b></sub>
-        </a>
-    </td>
-    <td align="center">
-        <a href="https://github.com/RealThanhNguyxn">
-            <img src="https://avatars.githubusercontent.com/u/274720769?v=4" width="50;" alt="RealThanhNguyxn"/>
-            <br />
-            <sub><b>RealThanhNguyxn</b></sub>
         </a>
     </td>
     <td align="center">
@@ -271,6 +220,8 @@ jobs:
             <sub><b>temotee2103</b></sub>
         </a>
     </td>
+</tr>
+<tr>
     <td align="center">
         <a href="https://github.com/Mq-b">
             <img src="https://avatars.githubusercontent.com/u/97590219?v=4" width="50;" alt="Mq-b"/>
@@ -278,20 +229,11 @@ jobs:
             <sub><b>Mq-b</b></sub>
         </a>
     </td>
-</tr>
-<tr>
     <td align="center">
         <a href="https://github.com/13eholder">
             <img src="https://avatars.githubusercontent.com/u/109021191?v=4" width="50;" alt="13eholder"/>
             <br />
             <sub><b>13eholder</b></sub>
-        </a>
-    </td>
-    <td align="center">
-        <a href="https://github.com/aichibazhang">
-            <img src="https://avatars.githubusercontent.com/u/14856120?v=4" width="50;" alt="aichibazhang"/>
-            <br />
-            <sub><b>aichibazhang</b></sub>
         </a>
     </td>
     <td align="center">
