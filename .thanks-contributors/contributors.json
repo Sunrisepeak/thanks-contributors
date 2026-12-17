@@ -1,6 +1,6 @@
 {
   "thanks-contributors": "1.1.0",
-  "count": 42,
+  "count": 43,
   "display": {
     "sort_pinned": [],
     "sort_by": "recent_commits",
@@ -131,6 +131,13 @@
       "name": "13eholder",
       "email": null,
       "login": "13eholder",
+      "contributions": 1,
+      "recent_commits": 1
+    },
+    {
+      "name": "Aimol-l",
+      "email": null,
+      "login": "Aimol-l",
       "contributions": 1,
       "recent_commits": 1
     },
@@ -966,7 +973,7 @@
       ]
     },
     "mcpp-community/mcpp": {
-      "count": 14,
+      "count": 15,
       "contributors": [
         {
           "name": "Sunrisepeak",
@@ -1022,6 +1029,10 @@
         },
         {
           "name": "yizhinailong",
+          "email": null
+        },
+        {
+          "name": "Aimol-l",
           "email": null
         }
       ]
