@@ -12,8 +12,8 @@
       "name": "Sunrisepeak",
       "email": null,
       "login": "Sunrisepeak",
-      "contributions": 2362,
-      "recent_commits": 1537
+      "contributions": 2365,
+      "recent_commits": 1539
     },
     {
       "name": "FrozenLemonTee",
@@ -100,6 +100,13 @@
       "recent_commits": 3
     },
     {
+      "name": "Aimol-l",
+      "email": null,
+      "login": "Aimol-l",
+      "contributions": 2,
+      "recent_commits": 2
+    },
+    {
       "name": "Creativecole",
       "email": null,
       "login": "Creativecole",
@@ -131,13 +138,6 @@
       "name": "13eholder",
       "email": null,
       "login": "13eholder",
-      "contributions": 1,
-      "recent_commits": 1
-    },
-    {
-      "name": "Aimol-l",
-      "email": null,
-      "login": "Aimol-l",
       "contributions": 1,
       "recent_commits": 1
     },
@@ -951,8 +951,13 @@
       ]
     },
     "mcpp-community/homebrew-mcpp": {
-      "count": 0,
-      "contributors": []
+      "count": 1,
+      "contributors": [
+        {
+          "name": "Sunrisepeak",
+          "email": null
+        }
+      ]
     },
     "mcpp-community/ibcs-us": {
       "count": 1,
@@ -1086,7 +1091,7 @@
       ]
     },
     "mcpp-community/mcpp-plugins": {
-      "count": 3,
+      "count": 4,
       "contributors": [
         {
           "name": "Sunrisepeak",
@@ -1098,6 +1103,10 @@
         },
         {
           "name": "julixian",
+          "email": null
+        },
+        {
+          "name": "Aimol-l",
           "email": null
         }
       ]
@@ -1172,8 +1181,12 @@
       ]
     },
     "mcpp-community/nix-mcpp": {
-      "count": 1,
+      "count": 2,
       "contributors": [
+        {
+          "name": "Sunrisepeak",
+          "email": null
+        },
         {
           "name": "lihaoze123",
           "email": null
